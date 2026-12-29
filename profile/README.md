@@ -34,7 +34,7 @@ A series of conversations with scientists exploring their career paths, challeng
 
 - [YouTube channel](https://www.youtube.com/@Mechanistica)
 - [Course materials and computational models](https://github.com/Mechanistica/mechanistic-modeling)
-- Educational website — coming soon.
+- - [Official educational website](https://mechanistica.github.io/).
 
 ---
 
